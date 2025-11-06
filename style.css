@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  color: white;
+  font-family: "Inter", sans-serif;
+  height: 100vh;
+}
+
+.sosial-profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 12%);
+  padding: 10px;
+  width: 250px;
+}
+
+.profile-img{
+  width: 32px;
+  height: auto;
+}
+
+.profile-name {
+}
+
+.city-name {
+}
+
+.profile-description {
+  color: hsl(75, 94%, 57%);
+}
+
+.sosial-links {
+}
+
+.sosial-links-list {
+}
+
+.sosial-links-item {
+}
+
+footer {
+  align-self: flex-end;
+}
